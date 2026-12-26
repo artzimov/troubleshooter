@@ -1,38 +1,38 @@
-<script>
-	import barcode from '#lib/assets/barcode2.svg';
+<script lang="ts">
+	import olyphant from '#lib/assets/olyphant.png';
+	import barcode from '#lib/assets/barcode.svg';
 	import qrcode from '#lib/assets/qrcode.svg';
+
+	type Code = 'qrcode' | 'barcode';
+	let code: Code = $state('qrcode');
+
+	function toggleCode(x: Code) {
+		code = x;
+	}
 </script>
 
+{#snippet menuIcon(src: string, id: Code)}
+	<button onclick={() => toggleCode(id)}>
+		<img {src} alt={id} class={`header-icon ${code === id ? ' active' : ' inactive'}`} />
+	</button>
+{/snippet}
+
 <header>
-	<h1>RFH</h1>
+	<img src={olyphant} alt="olyphant" width="100" />
 	<div class="flex gap-3">
-		<img src={barcode} alt="" height="30" width="30" />
-		<img src={qrcode} alt="" height="30" width="30" />
+		{@render menuIcon(qrcode, 'qrcode')}
+		{@render menuIcon(barcode, 'barcode')}
 	</div>
 </header>
 
-<div class="flex justify-center gap-6">
-	<div class="flex gap-3">
-		<img src={barcode} alt="" class="imagge" />
-		<img src={qrcode} alt="" class="imagge" />
-	</div>
-</div>
+<main></main>
 
 <style>
-	header {
-		display: flex;
-		height: 80px;
-		border-bottom: 2px solid black;
-		justify-content: space-between;
-		align-items: center;
-		padding-left: 30px;
-		padding-right: 30px;
+	.active {
+		background-color: var(--color-neutral-200);
 	}
 
-	.imagge {
-		background-color: white;
-		width: 120px;
-		height: 120px;
-		border: 2px solid orange;
+	.inactive {
+		background-color: var(--color-neutral-400);
 	}
 </style>

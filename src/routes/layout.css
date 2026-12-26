@@ -1,6 +1,29 @@
 @import 'tailwindcss';
 
+header {
+	/*background-color: var(--color-mauve-900);*/
+	/*background-color: var(--color-zinc-900);*/
+	background-color: var(--color-neutral-900);
+}
+
 body {
-	background-color: var(--color-gray-900);
-	color: var(--color-purple-700);
+	background-color: #171717;
+	color: #dcdcdc;
+}
+
+header {
+	display: flex;
+	height: 120px;
+	border-bottom: 2px solid black;
+	justify-content: space-between;
+	align-items: center;
+	padding-left: 30px;
+	padding-right: 30px;
+}
+
+.header-icon {
+	width: 50px;
+	height: 50px;
+	border: 2px solid black;
+	border-radius: 20%;
 }
