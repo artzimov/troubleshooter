@@ -7,18 +7,39 @@ header {
 }
 
 body {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
 	background-color: #171717;
 	color: #dcdcdc;
 }
 
 header {
 	display: flex;
-	height: 120px;
+	flex: 0 1 120px;
 	border-bottom: 2px solid black;
 	justify-content: space-between;
 	align-items: center;
-	padding-left: 30px;
-	padding-right: 30px;
+	padding-left: 120px;
+	padding-right: 60px;
+	box-sizing: border-box;
+}
+
+main {
+	flex: 1;
+	min-height: 0;
+	display: flex;
+	overflow: auto;
+}
+
+footer {
+	display: flex;
+	flex: 0 0 30px;
+	background-color: black;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	opacity: 30%;
 }
 
 .header-icon {
@@ -26,4 +47,8 @@ header {
 	height: 50px;
 	border: 2px solid black;
 	border-radius: 20%;
+}
+
+button {
+	cursor: pointer;
 }
