@@ -12,7 +12,11 @@
 	<CodeField />
 </main>
 
-<footer></footer>
+<footer>
+	<a href="https://github.com/artzimov/troubleshooter" target="_blank">
+		<img alt="github share icon" src="https://i.imgur.com/5Qr1cEC.png" width="20" height="20" />
+	</a>
+</footer>
 
 <style>
 </style>

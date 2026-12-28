@@ -46,6 +46,7 @@
 		flex-direction: column;
 		margin-top: 18px;
 	}
+
 	button {
 		width: 200px;
 		padding: 6px;
